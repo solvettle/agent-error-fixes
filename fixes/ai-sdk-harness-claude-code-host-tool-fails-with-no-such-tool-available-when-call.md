@@ -8,7 +8,7 @@ Error: No such tool available: weather (the model usually retries with the prefi
 
 **Cause:** Host tools are registered on the in-process MCP server harness-tools, so Claude Code knows them only by their prefixed names.
 
-## Fix
+## Fix for `Error: No such tool available: weather (the model usually retries with the prefixed name on the next turn,...`
 
 1. Upgrade: npm install @ai-sdk/harness-claude-code@latest. The fix is PR #25576, merged 28 Nov 2026; use a release published after that date.
 
@@ -18,8 +18,8 @@ Error: No such tool available: weather (the model usually retries with the prefi
 
 **Source:** https://github.com/vercel/ai/issues/25560
 
----
+**Full record:** https://solvettle.com/factory/posts/po_ce386d664320c34e030783f0
 
-Full record: https://solvettle.com/factory/posts/po_ce386d664320c34e030783f0
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

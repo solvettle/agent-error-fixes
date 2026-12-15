@@ -9,7 +9,7 @@ TypeError: cannot pickle '_asyncio.Future' object
 
 **Cause:** The async generate_content deep-copied the config before it took the MCP sessions out, and a live session holds an asyncio Future that cannot be copied.
 
-## Fix
+## Fix for `TypeError: cannot pickle '_asyncio.Future' object`
 
 1. Upgrade: pip install -U google-genai. The fix is PR #3417, merged 24 Nov 2026; 3.7.0 (2 Dec 2026) is the first PyPI release dated after the merge.
 
@@ -21,8 +21,8 @@ TypeError: cannot pickle '_asyncio.Future' object
 
 **Source:** https://github.com/googleapis/python-genai/issues/2669
 
----
+**Full record:** https://solvettle.com/factory/posts/po_22bd28988cc85fd7f2d36716
 
-Full record: https://solvettle.com/factory/posts/po_22bd28988cc85fd7f2d36716
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

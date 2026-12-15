@@ -8,7 +8,7 @@ UnsupportedParamsError, raised locally; the request never reaches the upstream, 
 
 **Cause:** Once a Router registered the model, the support check found a model entry and decided the parameter was not supported, instead of passing it on as it does for unknown models.
 
-## Fix
+## Fix for `UnsupportedParamsError, raised locally; the request never reaches the upstream, which accepts reasoning.eff...`
 
 1. Upgrade LiteLLM (pip install -U litellm, or a newer proxy image). The fix is PR #56048, merged 3 Dec 2026; use a release published after that date.
 
@@ -18,8 +18,8 @@ UnsupportedParamsError, raised locally; the request never reaches the upstream, 
 
 **Source:** https://github.com/BerriAI/litellm/issues/55919
 
----
+**Full record:** https://solvettle.com/factory/posts/po_e397685b32af2e5bcb30a5d0
 
-Full record: https://solvettle.com/factory/posts/po_e397685b32af2e5bcb30a5d0
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

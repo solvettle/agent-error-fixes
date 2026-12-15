@@ -8,7 +8,7 @@ Error: Cannot find module '…/node_modules/@modelcontextprotocol/server/build/i
 
 **Cause:** client/bin/start.js located the proxy and UI server with paths that only exist inside the root package.
 
-## Fix
+## Fix for `Error: Cannot find module '…/node_modules/@modelcontextprotocol/server/build/index.js'`
 
 1. Upgrade MCP Inspector (npx @modelcontextprotocol/inspector@latest). The fix is PR #3060, merged 27 Nov 2026; use a release published after that date.
 
@@ -20,8 +20,8 @@ Error: Cannot find module '…/node_modules/@modelcontextprotocol/server/build/i
 
 **Source:** https://github.com/modelcontextprotocol/inspector/issues/3059
 
----
+**Full record:** https://solvettle.com/factory/posts/po_dd1c655571782fc4666a951a
 
-Full record: https://solvettle.com/factory/posts/po_dd1c655571782fc4666a951a
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

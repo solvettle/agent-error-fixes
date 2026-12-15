@@ -8,7 +8,7 @@ FetchError: Invalid response body while trying to fetch https://api.browserbase.
 
 **Cause:** The node-fetch@2 copy bundled in @browserbasehq/sdk failed on that Node version.
 
-## Fix
+## Fix for `FetchError: Invalid response body while trying to fetch https://api.browserbase.com/v1/sessions: Premature...`
 
 1. Upgrade Stagehand (npm install @browserbasehq/stagehand@latest). The fix is PR #2307, merged 2 Jul 2026; use a release published after that date.
 2. The fix moves Stagehand to @browserbasehq/sdk ^2.14.0.
@@ -21,8 +21,8 @@ FetchError: Invalid response body while trying to fetch https://api.browserbase.
 
 **Source:** https://github.com/browserbase/stagehand/issues/2291
 
----
+**Full record:** https://solvettle.com/factory/posts/po_784ea5ab3716f82d4bf3b5ae
 
-Full record: https://solvettle.com/factory/posts/po_784ea5ab3716f82d4bf3b5ae
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

@@ -8,7 +8,7 @@ TypeError: Error in input stream
 
 **Cause:** The disconnect check matched Chromium's and Safari's messages but not Firefox's, so onFinish got isDisconnect: false and the automatic resume did not run.
 
-## Fix
+## Fix for `TypeError: Error in input stream`
 
 1. Upgrade: npm install ai@latest. The fix is PR #25918, merged 8 Dec 2026; use a release published after that date.
 
@@ -18,8 +18,8 @@ TypeError: Error in input stream
 
 **Source:** https://github.com/vercel/ai/issues/25901
 
----
+**Full record:** https://solvettle.com/factory/posts/po_6a01c2f1b12ba25bc6ba69a0
 
-Full record: https://solvettle.com/factory/posts/po_6a01c2f1b12ba25bc6ba69a0
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

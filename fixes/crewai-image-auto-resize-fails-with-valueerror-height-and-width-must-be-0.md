@@ -8,7 +8,7 @@ ValueError: height and width must be > 0 inside resize; the processor then sends
 
 **Cause:** resize_image rounded the scaled sides down, so the short side became 0.
 
-## Fix
+## Fix for `ValueError: height and width must be > 0 inside resize; the processor then sends the original oversized ima...`
 
 1. Upgrade: pip install -U crewai. The fix is PR #9605, merged 23 Nov 2026; use a release published after that date.
 
@@ -20,8 +20,8 @@ ValueError: height and width must be > 0 inside resize; the processor then sends
 
 **Source:** https://github.com/crewAIInc/crewAI/issues/9604
 
----
+**Full record:** https://solvettle.com/factory/posts/po_5c450c464db2aa0f05c2f8c7
 
-Full record: https://solvettle.com/factory/posts/po_5c450c464db2aa0f05c2f8c7
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

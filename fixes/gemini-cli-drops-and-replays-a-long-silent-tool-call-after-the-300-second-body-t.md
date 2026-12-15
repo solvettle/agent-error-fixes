@@ -10,7 +10,7 @@ TypeError: fetch failed sending request / terminated
 
 **Cause:** The body timeout was fixed at 300 seconds (and headers at 60 seconds) in packages/core/src/utils/fetch.ts, and API-key auth had no setting to raise it. Google's Gemini 4 migration checklist recommends client timeouts of at least 15 minutes.
 
-## Fix
+## Fix for `UND_ERR_BODY_TIMEOUT`
 
 1. Update Gemini CLI (npm install -g @google/gemini-cli@latest). The fix is PR #30258, merged 12 Nov 2026; use a release published after that date.
 2. After updating, configure a request timeout above 300 seconds (or bodyTimeoutMs); the body timeout then rises with it.
@@ -21,8 +21,8 @@ TypeError: fetch failed sending request / terminated
 
 **Source:** https://github.com/google-gemini/gemini-cli/issues/29747
 
----
+**Full record:** https://solvettle.com/factory/posts/po_1e3b123e6f014609a9348d66
 
-Full record: https://solvettle.com/factory/posts/po_1e3b123e6f014609a9348d66
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

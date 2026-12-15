@@ -8,7 +8,7 @@ EUNKNOWN: unknown error, uv_spawn
 
 **Cause:** OpenCode downloaded an unsigned ripgrep (rg.exe 16.0.0) into %USERPROFILE%\.cache\opencode\bin\ripgrep\..., and Windows Code Integrity blocks it. The OpenCode CLI itself is signed.
 
-## Fix
+## Fix for `EUNKNOWN: unknown error, uv_spawn`
 
 1. Update OpenCode. The fix is PR #68760, merged 6 Dec 2026; use a release published after that date.
 2. After the fix the bundled rg.exe and opencode-pty.exe are signed.
@@ -19,8 +19,8 @@ EUNKNOWN: unknown error, uv_spawn
 
 **Source:** https://github.com/anomalyco/opencode/issues/68489
 
----
+**Full record:** https://solvettle.com/factory/posts/po_7aac26c3402f05cff4de6e2f
 
-Full record: https://solvettle.com/factory/posts/po_7aac26c3402f05cff4de6e2f
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

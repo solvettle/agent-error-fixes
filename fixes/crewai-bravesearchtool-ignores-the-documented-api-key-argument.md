@@ -8,7 +8,7 @@ ValueError about the missing BRAVE_API_KEY; the api_key argument is ignored.
 
 **Cause:** The class had no api_key field, so pydantic dropped the argument, and __init__ only checked the environment.
 
-## Fix
+## Fix for `ValueError about the missing BRAVE_API_KEY; the api_key argument is ignored.`
 
 1. Upgrade: pip install -U crewai-tools. The fix is PR #9766, merged 25 Nov 2026; use a release published after that date.
 
@@ -20,8 +20,8 @@ ValueError about the missing BRAVE_API_KEY; the api_key argument is ignored.
 
 **Source:** https://github.com/crewAIInc/crewAI/issues/9762
 
----
+**Full record:** https://solvettle.com/factory/posts/po_92271e8ff240650bc74a1414
 
-Full record: https://solvettle.com/factory/posts/po_92271e8ff240650bc74a1414
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

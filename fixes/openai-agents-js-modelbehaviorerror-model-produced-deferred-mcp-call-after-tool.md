@@ -8,7 +8,7 @@ ModelBehaviorError: Model produced deferred MCP call OpenAI_Docs before it was l
 
 **Cause:** The runner recorded the discovered tools under the namespace name but checked the bare server label.
 
-## Fix
+## Fix for `ModelBehaviorError: Model produced deferred MCP call OpenAI_Docs before it was loaded via tool_search.`
 
 1. Upgrade: npm install @openai/agents@latest. The fix is PR #2045, merged 7 Oct 2026; use a release published after that date.
 
@@ -20,8 +20,8 @@ ModelBehaviorError: Model produced deferred MCP call OpenAI_Docs before it was l
 
 **Source:** https://github.com/openai/openai-agents-js/issues/2044
 
----
+**Full record:** https://solvettle.com/factory/posts/po_d90f1557ca8103b0348ddf2f
 
-Full record: https://solvettle.com/factory/posts/po_d90f1557ca8103b0348ddf2f
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

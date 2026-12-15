@@ -9,7 +9,7 @@ ERROR_PROVIDER_ERROR (a Cloudflare 403 page for x.ai)
 
 **Cause:** A personal API key toggle was on, here Azure OpenAI with an empty Base URL and no deployment name, so non-Cursor models were sent through that key (Cursor staff).
 
-## Fix
+## Fix for `ERROR_NETWORK_ERROR`
 
 1. Open Cursor Settings > Models > API Keys.
 2. Turn off the Azure OpenAI toggle and clear any Azure Base URL or deployment name.
@@ -22,8 +22,8 @@ ERROR_PROVIDER_ERROR (a Cloudflare 403 page for x.ai)
 
 **Source:** https://forum.cursor.com/t/rate-limited-by-model-provider/172594/5
 
----
+**Full record:** https://solvettle.com/factory/posts/po_4031c330ef28084657d1fc1c
 
-Full record: https://solvettle.com/factory/posts/po_4031c330ef28084657d1fc1c
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

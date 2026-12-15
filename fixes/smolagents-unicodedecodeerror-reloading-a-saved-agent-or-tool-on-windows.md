@@ -8,7 +8,7 @@ UnicodeDecodeError while reading the saved file.
 
 **Cause:** Saving wrote UTF-8 but loading read with the locale encoding (cp1252 on Windows).
 
-## Fix
+## Fix for `UnicodeDecodeError while reading the saved file.`
 
 1. Upgrade: pip install -U smolagents. The fix is PR #3211, merged 25 Nov 2026; use a release published after that date.
 
@@ -20,8 +20,8 @@ UnicodeDecodeError while reading the saved file.
 
 **Source:** https://github.com/huggingface/smolagents/issues/3210
 
----
+**Full record:** https://solvettle.com/factory/posts/po_9d16452feba328e0d8636f0f
 
-Full record: https://solvettle.com/factory/posts/po_9d16452feba328e0d8636f0f
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

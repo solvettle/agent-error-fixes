@@ -8,7 +8,7 @@ TypeError: Object of type bytes is not JSON serializable
 
 **Cause:** send_tool_response serialized the message with _common.convert_to_dict, which left the blob's bytes raw, and json.dumps cannot write bytes.
 
-## Fix
+## Fix for `TypeError: Object of type bytes is not JSON serializable`
 
 1. Upgrade: pip install -U google-genai. The fix is PR #3134, merged 21 Oct 2026; 2.33.0 (23 Oct 2026) is the first PyPI release dated after the merge.
 
@@ -20,8 +20,8 @@ TypeError: Object of type bytes is not JSON serializable
 
 **Source:** https://github.com/googleapis/python-genai/issues/3022
 
----
+**Full record:** https://solvettle.com/factory/posts/po_16904c675a4d990a8c3ab8cd
 
-Full record: https://solvettle.com/factory/posts/po_16904c675a4d990a8c3ab8cd
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.

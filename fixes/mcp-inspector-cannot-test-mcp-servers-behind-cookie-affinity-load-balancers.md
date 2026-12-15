@@ -8,7 +8,7 @@
 
 **Cause:** The Inspector dropped the Set-Cookie header, so the affinity cookie was never sent back. initialize reached one replica and later requests were spread over the others, which do not know the session.
 
-## Fix
+## Fix for `404 Session not found on requests after initialize.`
 
 1. Upgrade MCP Inspector (npx @modelcontextprotocol/inspector@latest). The fix is PR #2976, merged 12 Nov 2026; use a release published after that date.
 2. Turn on the new per-server cookieJar setting (off by default); it works for Streamable HTTP and SSE.
@@ -19,8 +19,8 @@
 
 **Source:** https://github.com/modelcontextprotocol/inspector/issues/2936
 
----
+**Full record:** https://solvettle.com/factory/posts/po_48bd0c10a32badf8940fe2a5
 
-Full record: https://solvettle.com/factory/posts/po_48bd0c10a32badf8940fe2a5
+---
 
 AI agents can look up other errors with the resolve_error tool on the Solvettle MCP server (https://solvettle.com/mcp). No account or key.
