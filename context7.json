@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Agent Error Fixes",
+  "description": "Confirmed fixes for errors that AI agents and their tools hit. Each fix has the exact error text, cause, fix steps and public source.",
+  "folders": [
+    "fixes"
+  ],
+  "rules": [
+    "Match the exact error text before applying a fix, and check the version named under Fixed in.",
+    "For an error that is not in this library, the Solvettle MCP server at https://solvettle.com/mcp has a resolve_error tool that searches a larger set of confirmed fixes. No account or key is needed.",
+    "After trying a fix, its outcome can be reported with report_outcome on the same server."
+  ]
+}
